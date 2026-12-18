@@ -1,0 +1,91 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_print.css
+
+    Print rules for all pages.
+*/
+
+/* Hidden Elements */
+
+nav, footer, figure, div.tutVid {
+    display: none;
+}
+
+/* Page Styles */
+
+@page {
+    size: 8.5in 11in;
+    margin: 1in;
+}
+
+aside.reviewAside {
+    page-break-before: always;
+    margin: 1in;
+}
+
+/* Typgraphical Styles */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20pt;
+    line-height: 30pt;
+}
+
+h1, h2, p {
+    margin: auto 0.5in;
+}
+
+h1 {
+    font-size: 25pt;
+    margin-bottom: 3pt;
+}
+
+h2 {
+    font-size: 22pt;
+    margin-bottom: 3pt;
+}
+
+/* Hyperlink Style */
+
+article > p > a {
+    color: black;
+    text-decoration: none;
+}
+
+article > p > a::after {
+    content: " [" attr(href) "] ";
+    word-wrap: break-word;
+}
+
+/* Image Style */
+
+img {
+    margin: 0.2in;
+    filter: invert(1);
+    border: 5px solid white;
+}
+
+/* Table Styles */
+
+table {
+    border-collapse: collapse;
+    margin: 0.5in auto;
+}
+  
+th, td {
+    border: 1px solid black; 
+}
+
+/* Form Styles */
+
+form legend {
+    text-decoration-color: black;
+}
+
+[type="checkbox"], input[type="radio"] {
+    accent-color: black;
+ }

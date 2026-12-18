@@ -1,0 +1,142 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_base.css
+
+    Style sheet for all screen sizes.
+*/
+
+/* Header Styles */
+
+header {
+   background: black;
+   width: 100%;
+}
+
+img#logoBanner {
+   display: block;
+   max-width: 500px;
+   margin: 0px auto;
+}
+
+/* Navigation List Styles */
+
+a#navIcon {
+   display: none;
+}
+
+header nav ul li a {
+   font-size: 1.5em; 
+   font-family: 'Courier New', Courier, serif; 
+   color: white;
+   display: block;
+   padding: 5px 10px;
+}
+
+header nav ul li a:hover, header nav ul li a:active {
+   color: rgb(248, 119, 112);
+   font-weight: bolder;
+}
+
+/* HTML and Body Styles */
+
+html {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 1em;
+   background: black;
+}
+
+body {
+   background: white;
+}
+
+p {
+   line-height: 1.2em;
+   margin: 5px;
+}
+
+a {
+   text-decoration: none;
+   color: rgb(207, 74, 67);
+   font-weight: bold;
+}
+
+/* Section and Article Styles */
+
+section {
+   background: white;
+
+}
+
+article {
+   width: 95%;
+   margin: 10px auto;
+}
+
+section h1 {
+   font-family: 'Courier New', Courier, serif;
+   font-size: 1.5em;
+   font-weight: bold;
+   padding: 10px 5px;
+}
+
+section h2 {
+   font-family: 'Courier New', Courier, serif;
+   font-size: 1.2em;
+   font-weight: bold;
+   padding: 10px 5px;
+}
+
+/* Ordered List Style */
+
+ol {
+   margin-left: 35px;
+   margin-top: -10px;
+}
+
+/* Aside Styles */
+
+aside {
+   background-color: rgb(248, 119, 112);
+   padding: 10px;
+}
+
+aside h1 {
+   font-family: 'Courier New', Courier, serif;
+   font-size: 1.5em;
+   font-weight: bold;
+   padding: 10px 5px;
+   text-align: center;
+}
+
+/* Figure Styles */
+
+figure {
+   margin: 10px auto;
+   width: 90%;
+}
+
+figure img {
+   display: block;
+   width: 100%;
+}
+
+figure figcaption {
+   background-color: white;
+   padding: 10px 0;
+   text-align: center;
+}
+
+/* Footer Styles */
+
+footer {
+   background: black;
+   font-size: 1em; 
+   font-family: 'Courier New', Courier, serif;
+   color: white;
+   text-align: center;
+   padding: 10px;
+}

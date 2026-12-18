@@ -1,0 +1,53 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_styles.css
+
+    Style sheet for different screen sizes.
+*/
+
+/* Import base style sheet */
+
+@import url(pp_base.css);
+
+/* Mobile Styles */
+
+@media only screen and (max-width: 480px) {
+
+    /* Header Styles */
+
+    header img#logoBanner {
+        max-width: 100%;
+    }
+
+    /* Navigation List Styles */
+
+    a#navIcon {
+        display: block;
+    }
+
+    header nav ul {
+        display: none;
+    }
+
+    a#navIcon:hover+ul, nav ul:hover {
+        display: block;
+    }   
+}
+
+/* Desktop and Tablet Styles */
+
+@media only screen and (min-width: 481px) {
+
+    /* Navigation List Styles */
+
+    header nav ul {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+     }
+
+}

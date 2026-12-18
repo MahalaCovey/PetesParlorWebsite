@@ -1,0 +1,26 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_quotes.css
+
+    Style sheet for reviews in blockquotes.
+*/
+
+aside {
+    background-color: white;
+}
+
+blockquote {
+    margin-bottom: 30px;
+}
+
+blockquote::before {
+    content: "\201C";
+    font-size: 3em;
+    font-weight: bold;
+    color: rgb(170, 63, 57);
+    text-shadow: black 1px 2px;
+}

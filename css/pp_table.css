@@ -1,0 +1,49 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_table.css
+
+    Style sheet for table.
+*/
+
+table {
+    margin: 0 20px;
+    margin-bottom: 50px;
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 50px;
+
+}
+
+table th, table td {
+    border: 1px solid black;
+    text-align: center;
+}
+
+table caption {
+    font-family: 'Courier New', Courier, serif;
+   font-size: 1.5em;
+   font-weight: bold;
+}
+
+table col#hours {
+    width: 5%;
+    background-color: rgb(186, 185, 185);
+}
+
+table col.days {
+    width: 10%;
+    background-color: rgb(186, 185, 185);
+}
+
+table td.closed {
+    background-color: lightgray;
+    font-style: italic;
+}
+
+table td.open {
+    background-color: palegreen;
+}

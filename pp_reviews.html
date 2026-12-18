@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+        Author: Mahala Covey
+        Date:   5/3/2024
+
+        Filename: pp_revews.html
+
+        Pete's Parlor page showing reviews on business and service.
+    -->
+
+    <title>Pete's Parlor Reviews</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="keywords" content="ice cream reviews, parlor reviews, small business reviews" />
+    <meta name="description" content="See what our loyal customers have to say about Pete's Parlor!" />
+    <link href="css/pp_reset.css" rel="stylesheet" media="all"/>
+    <link href="css/pp_styles.css" rel="stylesheet" media="screen"/> 
+    <link href="css/pp_grid.css" rel="stylesheet" media="screen"/>
+    <link href="css/pp_form.css" rel="stylesheet" media="all"/>
+    <link href="css/pp_quotes.css" rel="stylesheet" media="screen"/>
+    <link href="css/pp_print.css" rel="stylesheet" media="print" />
+</head>
+
+<body>
+    <header>
+        <a href="pp_index.html"><img src="images/pp_banner.png" alt="Pete's Parlor" id="logoBanner" /></a>
+        <nav> <a id ="navIcon" href="#"><img src="images/pp_navicon.png" alt="" /></a>
+            <ul>
+                <li><a href="pp_index.html">Home</a></li>
+                <li><a href="pp_story.html">Pete's Story</a></li>
+                <li><a href="pp_menu.html">Menu</a></li>
+                <li><a href="pp_hours.html">Hours</a></li>
+                <li><a href="pp_reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <article>
+            <h1>Review Us!</h1>
+            <p>Use the form below to tell us about your experience and recieve a free cone for your time!</p>
+        </article>
+
+        <form action="#" method="post">
+            <h2>Review Form</h2>
+            <legend>Your Ice-Cream</legend>
+            <fieldset class="flavorChoice">
+                <label for="flavorList">Flavor</label>
+                <select name="flavorType" id="flavorList">
+                    <option value="chocolate">Chocolate</option>
+                    <option value="neapolitan">Neapolitan</option>
+                    <option value="vanilla">Vanilla</option>
+                    <option value="strawberry">Strawberry</option>
+                    <option value="banana">Banana</option>
+                    <option value="cherry">Cherry</option>
+                    <option value="lemon">Lemon</option>
+                    <option value="caramel">Caramel</option>
+                    <option value="mint">Mint Chocolate Chip</option>
+                    <option value="peanut">Peanut Butter</option>  
+                </select>
+
+                <fieldset class="toppingsChoice">
+                    <legend>Toppings</legend>
+
+                    <div class="toppingsRow">
+                        <input name="cherries" id="cherriesCheck" value="cherries" type="checkbox" />
+                        <label for="cherriesCheck">Cherries</label>
+
+                        <input name="cookies" id="cookiesCheck" value="cookieCrumbles" type="checkbox" />
+                        <label for="cookiesCheck">Cookie Crumbles</label>
+
+                        <input name="hotFudge" id="hotFudgeCheck" value="hotFudge" type="checkbox" />
+                        <label for="hotFudgeCheck">Hot Fudge</label>
+                    </div>
+                
+
+                    <div class="toppingsRow">
+                        <input name="marshmallows" id="marshmallowsCheck" value="marshmallows" type="checkbox" />
+                        <label for="sprinklesCheck">Marshmallows</label>
+
+                        <input name="sprinkles" id="sprinklesCheck" value="sprinkles" type="checkbox" />
+                        <label for="sprinklesCheck">Sprinkles</label>
+
+                        <input name="syrup" id="syrupCheck" value="syrup" type="checkbox" />
+                        <label for="syrupCheck">Syrup</label>
+                    </div>
+
+                    <div class="toppingsRow">
+                        <input name="vanillaChips" id="vanillaChipsCheck" value="vanillaChips" type="checkbox" />
+                        <label for="vanillaChipsCheck">Vanila Chips</label>
+
+                        <input name="whippedCream" id="whippedCreamCheck" value="whippedCream" type="checkbox" />
+                        <label for="whippedCreamCheck">Whipped Cream</label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="coneChoice">
+                    <legend>Cone Type</legend>
+                    <input name="cType" value="waffle" id="cWaffle" type="radio" checked />
+                    <label for="cWaffle">Waffle</label>
+
+                    <input name="cType" value="sugar" id="cSugar" type="radio" />
+                    <label for="cSugar">Sugar</label>
+                    
+                    <input name="cType" value="cake" id="cCake" type="radio" />
+                    <label for="cCake">Cake</label>
+                </fieldset>
+            </fieldset>
+
+        
+        <fieldset class="conctactInfo">
+            <legend>Your Contact Information</legend>
+
+            <div class="contactRow">
+                <label for="fName">First Name</label>
+                <input name="contactFirst" id="fName" type="text">
+            </div>
+
+            <div class="contactRow">
+                <label for="lName">Last Name</label>
+                <input name="contactLast" id="lName" type="text">
+            </div>
+
+            <div class="contactRow">
+                <label for="phone">Phone Number</label>
+                <input name="contactPhone" id="phone" type="tel">
+            </div>
+        
+            <div class="contactRow">
+                <label for="email">Email Address</label>
+                <input name="contactEmail" id="email" type="email">
+            </div>
+
+            <div class="contactRow">
+            <label for="comBox">Additional Comments</label>
+            <textarea name="comments" id="comBox" placeholder="This part of your review could appear on our website!" wrap="hard"></textarea>
+            </div>
+        </fieldset>
+
+        <div class="buttons">
+            <input type="submit" value="Send" class="submitButton"/>
+            <input type="reset" value="Cancel" class="resetButton"/>
+        </div>
+           
+        </form>
+
+    </section>
+
+    <aside class="reviewAside">
+        <h1>Reviews</h1>
+        <blockquote>
+            Me and my family love Pete's! We go every Saturday.
+        </blockquote>
+        <blockquote>
+            I proposed to my fianc&#233 at Pete's Parlor and they gave me free ice cream!
+        </blockquote>
+        <blockquote>
+            Pete's is a great weekend treat for the whole family.
+        </blockquote>
+        <blockquote>
+            Pete's Parlor is a wonderful place to relax and unwind after work.
+        </blockquote>
+        <blockquote>
+            They have such great toppings! I usually get them all.
+        </blockquote>
+        <blockquote>
+            I grew up with Pete and can say he's come a long way! His ice cream recipes have improved.
+        </blockquote>
+        <blockquote>
+            The parlor has a great atmosphere!
+        </blockquote>
+        <blockquote>
+            I get peanut butter ice cream for my dog after our long walks!
+        </blockquote>
+        <blockquote>
+            I had my birthday here and really enjoyed it! Ice cream is my passion!
+        </blockquote>
+    </aside>
+
+    <footer>
+        <p>&copy 2024 Pete's Parlor. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>

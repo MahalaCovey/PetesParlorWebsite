@@ -1,0 +1,46 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_grid.css
+
+    Grid for all pages.
+*/
+
+body > header {
+    grid-row: 1;
+    grid-column: 1/-1;
+}
+
+body > article {grid-area: main;}
+body > aside {grid-area: aside;}
+body > footer {grid-area: footer;}
+
+/* Mobile Styles - One Column Grid */
+
+@media only screen and (max-width: 480px) {
+
+    body {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: "header"
+                              "main"
+                              "aside"
+                              "footer";
+    }
+}
+
+/* Desktop and Tablet Styles - Two Column Grid */
+
+@media only screen and (min-width: 481px) {
+
+    body {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "header header"
+                              "main aside"
+                              "footer footer";
+    }
+}

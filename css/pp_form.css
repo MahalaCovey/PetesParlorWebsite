@@ -1,0 +1,85 @@
+@charset "utf-8";
+
+/*
+    Author: Mahala Covey
+    Date:   5/3/2024
+
+    Filename: pp_form.css
+
+    Style sheet for form.
+*/
+
+form {
+    margin: 50px auto;
+    padding: 20px;
+    width: 50%;
+    background-color: antiquewhite;
+    border-radius: 30px; 
+    border-style: double;
+    border-width: 10px;
+}
+
+fieldset {
+    border: none;
+    text-align: center;
+}
+
+form legend {
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 5px;
+    text-decoration: underline;
+    text-decoration-color: rgb(170, 63, 57);
+    text-decoration-style: double;
+}
+
+form label {
+    display: inline-block;
+    margin-right: 10px;   
+}
+
+form h2 {
+    text-align: center;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    margin-right: 2px; 
+    accent-color: rgb(170, 63, 57);
+ }
+
+textarea {
+    height: 100px;
+    width: 100%;
+    resize: none;
+}
+
+/* Row Style */
+
+div.contactRow, div.toppingsRow { 
+    display: flex; 
+    flex-flow: row wrap; 
+    margin: 10px 0px;
+}
+
+/* Button Styles */
+
+form .submitButton, form .resetButton {
+    background: white;
+    border-radius: 50%;
+    border-width: 1.5px;
+    border-style: solid;
+    padding: 10px;
+    font-size: 0.5em;
+    font-weight: bold;
+}
+
+form .submitButton {
+    margin-right: 25px;   
+}
+
+form .buttons {
+    display: flex;
+    justify-content: center;
+}
