@@ -14,7 +14,7 @@ This page details Pete's childhood inspiration for the company along with an emb
 This page displays a menu of ice cream flavors, toppings, and cones.
 
 ### Hours (`pp_hours.html`)
-This page uses a table to display hours of operation.
+This page uses a `table` to display hours of operation.
 
 ## Reviews (`pp_reviews.html`)
 Lastly, this page implements a review form and `aside` element to display established reviews for the company.
